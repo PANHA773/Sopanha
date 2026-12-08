@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111114" />
+  <title>Sophanha — Selected Work</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="scroll-canvas" aria-hidden="true"></canvas>
+
+  <main class="story" aria-label="Sophanha portfolio">
+    <section id="intro" class="story-section" data-panel="intro" aria-label="Introduction"></section>
+    <section id="about" class="story-section" data-panel="about" aria-label="About Sophanha"></section>
+    <section id="work" class="story-section" data-panel="work" aria-label="Selected work"></section>
+    <section id="contact" class="story-section" data-panel="contact" aria-label="Contact"></section>
+  </main>
+
+  <div class="overlay" aria-live="polite">
+    <div class="topline"><span>SOPHANHA</span><span>PORTFOLIO · 2026</span></div>
+
+    <article class="panel panel--intro is-active" data-content="intro">
+      <div class="intro-copy">
+        <p class="eyebrow">CREATIVE PORTFOLIO</p>
+        <h1>Sophanha<span class="period">.</span></h1>
+        <p class="lede">Thoughtful ideas.<br />Made to move people.</p>
+      </div>
+      <p class="scroll-cue"><span></span> SCROLL TO EXPLORE</p>
+      <p class="side-note">A selection of ideas, stories<br />and work in progress.</p>
+    </article>
+
+    <article class="panel panel--about" data-content="about">
+      <div class="section-heading"><span class="eyebrow">01 / A LITTLE ABOUT ME</span><h2>Curiosity<br />in motion.</h2></div>
+      <div class="section-copy"><p class="copy-kicker">HELLO, I'M SOPHANHA</p><p>I’m a multidisciplinary creative who enjoys turning thoughtful ideas into clear, memorable experiences. I bring curiosity, care and a considered eye to every detail.</p><p>From the first sketch to the final frame, I look for the human story at the heart of the work.</p></div>
+      <span class="panel-index">01</span>
+    </article>
+
+    <article class="panel panel--work" data-content="work">
+      <div class="section-heading"><span class="eyebrow">02 / SELECTED WORK</span><h2>Made with<br />intention.</h2></div>
+      <div class="work-list">
+        <div class="work-item"><span>01</span><div><h3>Visual stories</h3><p>Art direction · Image making</p></div><span class="arrow">↗</span></div>
+        <div class="work-item"><span>02</span><div><h3>Digital experiences</h3><p>Design · Interaction</p></div><span class="arrow">↗</span></div>
+        <div class="work-item"><span>03</span><div><h3>Ideas in motion</h3><p>Concept · Motion</p></div><span class="arrow">↗</span></div>
+      </div>
+      <span class="panel-index">02</span>
+    </article>
+
+    <article class="panel panel--contact" data-content="contact">
+      <div class="contact-main">
+        <span class="eyebrow">03 / THE NEXT CHAPTER</span>
+        <h2>Have a good<br />feeling?</h2>
+        <p>Let’s make something meaningful together.</p>
+        <div class="contact-actions">
+          <a class="contact-link" href="mailto:hello@sophanha.com?subject=Let%E2%80%99s%20work%20together">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 6.5h17v11h-17z"/><path d="m4 7 8 6 8-6"/></svg>
+            <span>EMAIL ME</span><span class="contact-arrow">↗</span>
+          </a>
+          <span class="contact-note">Open for thoughtful collaborations<br />and interesting conversations.</span>
+        </div>
+      </div>
+      <div class="contact-socials" aria-label="Social profiles">
+        <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.2 8.8v10M5.2 5.4v.1M10 18.8v-10h4.1v1.4c.7-1.1 1.8-1.7 3.3-1.7 2.6 0 4.1 1.7 4.1 4.7v5.6h-4.1v-5.2c0-1.5-.6-2.3-1.8-2.3-1.3 0-1.8.9-1.8 2.4v5.1H10Z"/></svg>
+          <span>LINKEDIN</span><b>↗</b>
+        </a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.6 6.7h.01"/></svg>
+          <span>INSTAGRAM</span><b>↗</b>
+        </a>
+        <a href="https://www.facebook.com/your.username" target="_blank" rel="noreferrer" aria-label="Facebook sample profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.2 20v-7.3h2.5l.4-3h-2.9V7.8c0-.9.3-1.5 1.5-1.5h1.6V3.6c-.8-.1-1.6-.2-2.5-.2-2.5 0-4.2 1.5-4.2 4.3v2h-2.7v3h2.7V20h3.6Z"/></svg>
+          <span>FACEBOOK</span><b>↗</b>
+        </a>
+        <a href="https://t.me/your_username" target="_blank" rel="noreferrer" aria-label="Telegram sample profile">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 4-3.3 16-6.1-4.5-3.2 3 .5-5.1L18 6.2 7.2 12.8 3 11.3 21 4Z"/><path d="m8.4 13.4 9.6-7.2"/></svg>
+          <span>TELEGRAM</span><b>↗</b>
+        </a>
+      </div>
+      <div class="contact-footer"><span>THANK YOU FOR SCROLLING</span><span>SOPHANHA · 2026</span></div>
+      <span class="panel-index">03</span>
+    </article>
+  </div>
+
+  <nav class="progress-nav" aria-label="Page sections">
+    <a href="#intro" aria-label="Introduction" class="is-active"></a><a href="#about" aria-label="About"></a><a href="#work" aria-label="Selected work"></a><a href="#contact" aria-label="Contact"></a>
+  </nav>
+  <script src="script.js"></script>
+</body>
+</html>
